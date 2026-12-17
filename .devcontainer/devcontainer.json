@@ -1,0 +1,17 @@
+{
+  "name": "CUDA C++ Development",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+  "runArgs": [
+    "--gpus=all"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "nvidia.nsight-vscode-edition"
+      ]
+    }
+  }
+}
